@@ -94,7 +94,7 @@ json
       "args": ["absolute/path/to/python-server/server.py"]
     },
     "typescript-demo": {
-      "command": "node",
+      "command": "node1",
       "args": ["absolute/path/to/typescript-server/dist/server.js"]
     }
   }
